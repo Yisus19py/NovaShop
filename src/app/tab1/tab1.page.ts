@@ -18,10 +18,12 @@ import {
   IonSpinner,
   IonSearchbar,
   IonSelect,
-  IonSelectOption
+  IonSelectOption,
+  IonButton
 } from '@ionic/angular';
 
 import { Productos } from '../services/productos';
+import { Carrito } from '../services/carrito';
 
 @Component({
   selector: 'app-tab1',
@@ -45,7 +47,8 @@ import { Productos } from '../services/productos';
   IonSpinner,
   IonSearchbar,
   IonSelect,
-  IonSelectOption
+  IonSelectOption, 
+  IonButton
 ],
 })
 export class Tab1Page implements OnInit {
@@ -62,6 +65,7 @@ export class Tab1Page implements OnInit {
 
   constructor(
     private productosService: Productos,
+    private carritoService: Carrito,
     private cd: ChangeDetectorRef
   ) {}
 
@@ -104,7 +108,13 @@ filtrarProductos() {
       producto.category === this.categoriaSeleccionada;
 
     return coincideNombre && coincideCategoria;
-  });
-}
 
+  
+  });
+  
+}
+agregarAlCarrito(producto: any){
+      this.carritoService.agregarProductos(producto);
+      alert('Producto agregado al carrito');
+}
 }
