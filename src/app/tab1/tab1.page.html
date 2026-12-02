@@ -19,12 +19,16 @@
   </ion-searchbar>
 
   
+
 <ion-select
   label="Categoría"
   label-placement="stacked"
   interface="popover"
+  placeholder="Seleccionar categoría"
+  [interfaceOptions]="{ header: 'Elegir categoría' }"
   [(ngModel)]="categoriaSeleccionada"
   (ionChange)="filtrarProductos()">
+
 
   <ion-select-option value="todas">
     Todas las categorías

@@ -1,0 +1,88 @@
+
+ion-content {
+--background: #f5f6f8;
+}
+
+h2 {
+color: #222428;
+font-size: 22px;
+font-weight: 600;
+margin-bottom: 6px;
+}
+
+p {
+color: #666;
+font-size: 14px;
+}
+
+ion-searchbar {
+--background: #ffffff;
+--border-radius: 10px;
+--box-shadow: none;
+padding: 10px 0;
+}
+
+
+ion-select {
+background: #ffffff;
+color: #222428;
+--placeholder-color: #666666;
+--placeholder-opacity: 1;
+--highlight-color: #2563a6;
+border-radius: 10px;
+margin: 8px 0 16px;
+padding: 12px;
+min-height: 65px;
+}
+
+
+ion-card {
+margin: 8px 0;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+overflow: hidden;
+background: #ffffff;
+}
+
+ion-img {
+height: 180px;
+object-fit: contain;
+padding: 10px;
+background: #ffffff;
+}
+
+ion-card-title {
+font-size: 16px;
+font-weight: 600;
+color: #222428;
+}
+
+ion-card-content h2 {
+color: #2563a6;
+font-size: 20px;
+font-weight: 700;
+margin: 12px 0;
+}
+
+ion-button {
+--border-radius: 8px;
+--background: #2563a6;
+font-size: 14px;
+font-weight: 500;
+margin-top: 12px;
+}
+
+ion-header {
+ion-toolbar {
+    --background: #2563a6;
+    --color: #ffffff;
+    --min-height: 60px;
+}
+
+ion-title {
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+}
+}

@@ -1,0 +1,85 @@
+
+ion-content {
+--background: #f5f6f8;
+}
+
+ion-header ion-toolbar {
+--background: #2563a6;
+--color: #ffffff;
+--min-height: 60px;
+}
+
+ion-header ion-title {
+font-size: 19px;
+font-weight: 600;
+letter-spacing: 0.3px;
+color: #ffffff;
+}
+
+h2 {
+color: #222428;
+font-size: 20px;
+font-weight: 600;
+margin-bottom: 16px;
+}
+
+ion-list {
+background: transparent;
+}
+
+ion-item {
+--background: #ffffff;
+--border-radius: 12px;
+--padding-start: 12px;
+--inner-padding-end: 12px;
+margin-bottom: 12px;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+ion-thumbnail {
+--size: 75px;
+--border-radius: 8px;
+margin-right: 12px;
+}
+
+ion-thumbnail img {
+object-fit: contain;
+}
+
+ion-label h2 {
+font-size: 15px;
+font-weight: 600;
+margin-bottom: 8px;
+}
+
+ion-label p {
+color: #666666;
+font-size: 13px;
+margin: 6px 0;
+}
+
+ion-label ion-button {
+margin: 5px 3px 5px 0;
+--border-radius: 7px;
+}
+
+ion-label p:last-of-type {
+color: #2563a6;
+font-weight: 600;
+}
+
+.total-carrito {
+background: #ffffff;
+padding: 16px;
+margin-top: 20px;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+.total-carrito h2 {
+color: #2563a6;
+font-size: 22px;
+font-weight: 700;
+margin: 0;
+}
